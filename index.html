@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موقعي الشخصي | سيرة ذاتية وأعمال</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-i18n="brand">اسمي</a>
+      <div class="top-controls">
+        <div class="mode-switcher">
+          <button class="theme-btn active" data-theme="dark" aria-label="الوضع الليلي" title="الوضع الليلي">🌙</button>
+          <button class="theme-btn" data-theme="light" aria-label="الوضع النهاري" title="الوضع النهاري">☀️</button>
+          <button class="theme-btn" data-theme="sunset" aria-label="وضع الألوان" title="وضع الألوان">🦋</button>
+        </div>
+      </div>
+      <button class="lang-toggle" type="button" aria-label="تبديل اللغة" title="تبديل اللغة">EN</button>
+      <button class="nav-toggle" aria-label="قائمة التنقل">☰</button>
+      <nav class="nav-menu">
+        <a href="#about" data-i18n="navAbout">من أنا</a>
+        <a href="#works" data-i18n="navWorks">أعمالي</a>
+        <a href="#resume" data-i18n="navResume">السيرة</a>
+        <a href="#contact" data-i18n="navContact">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="heroIntro">مرحباً بك في موقعي</p>
+          <h1 data-i18n="heroTitle">أنا مطوِّر / مصمم / مبرمج شبكات</h1>
+          <p data-i18n="heroText">أقدم حلولاً رقمية مبتكرة، وأعرض مشاريع واضحة التصميم والتنفيذ. استعرض سيرتي الذاتية، واطلع على أعمالي الحديثة.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works" data-i18n="heroBtnProjects">عرض المشاريع</a>
+            <a class="btn btn-secondary" href="#resume" data-i18n="heroBtnResume">تحميل السيرة</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img class="hero-avatar" src="profile.jpeg" alt="الصورة الشخصية" onerror="this.src='profile-placeholder.svg'" />
+          <div class="hero-card-content">
+            <p data-i18n="heroNameLabel">مرحباً، أنا</p>
+            <h2 data-i18n="heroName">حسام الجبولي</h2>
+            <p data-i18n="heroRole">مصمّم ومطوّر ويب أعمل على تحويل الأفكار إلى مواقع وتطبيقات رقمية مميزة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span data-i18n="aboutTitleSpan">من أنا</span>
+          <h2 data-i18n="aboutTitle">نبذة قصيرة عني</h2>
+        </div>
+        <div class="about-grid">
+          <div>
+            <p data-i18n="aboutText"> مطوّر مواقع إلكترونية أعمل على بناء واجهات قوية وسهلة الاستخدام، وأحب تحويل الأفكار إلى تجربة رقمية فعّالة. خبرتي تغطي التصميم، التطوير، وإدارة المشاريع التقنية.</p>
+            <ul class="stats-list">
+              <li><strong>2+</strong> <span data-i18n="statExperience">سنوات خبرة</span></li>
+              <li><strong>20+</strong> <span data-i18n="statProjects">مشروع مكتمل</span></li>
+              <li><strong>3</strong> <span data-i18n="statFields">مجالات تخصص</span></li>
+            </ul>
+          </div>
+          <div class="skills-card">
+            <h3 data-i18n="skillsTitle">مهاراتي الرئيسية</h3>
+            <div class="skill-bar"><span data-i18n="skillUI">تصميم واجهات</span><div><span style="width: 90%"></span></div></div>
+            <div class="skill-bar"><span data-i18n="skillDev">تطوير ويب</span><div><span style="width: 85%"></span></div></div>
+            <div class="skill-bar"><span data-i18n="skillCMS">إدارة محتوى</span><div><span style="width: 75%"></span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span data-i18n="worksTitleSpan">مشاريعي</span>
+          <h2 data-i18n="worksTitle">أعمالي المميزة</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3 data-i18n="project1Title">موقع تجاري</h3>
+            <p data-i18n="project1Text">تصميم متجر إلكتروني متجاوب مع صفحة منتجات منظمة وسهلة التصفح.</p>
+          </article>
+          <article class="project-card">
+            <h3 data-i18n="project2Title">لوحة تحكم</h3>
+            <p data-i18n="project2Text">نظام إدارة بيانات مع تقارير ورسوم بيانية توضيحية.</p>
+          </article>
+          <article class="project-card">
+            <h3 data-i18n="project3Title">منصة تعليمية</h3>
+            <p data-i18n="project3Text">منصة تدريب ودورات تفاعلية تدعم المستخدمين على مختلف الأجهزة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section section-alt">
+      <div class="container resume-grid">
+        <div>
+          <div class="section-header">
+            <span data-i18n="resumeTitleSpan">السيرة</span>
+            <h2 data-i18n="resumeTitle">المؤهلات والخبرة</h2>
+          </div>
+          <div class="resume-item">
+            <h3 data-i18n="resumeJobTitle">المسمى الوظيفي</h3>
+            <span data-i18n="resumeJobLabel">مطوّر واجهات / مطور شبكات / مصمم UX</span>
+            <p data-i18n="resumeJobText">عملت على مشاريع متنوعة في القطاعين العام والخاص، مع تركيز على الجودة وتجربة المستخدم.</p>
+          </div>
+          <div class="resume-item">
+            <h3 data-i18n="resumeQualificationTitle">المؤهلات</h3>
+            <span data-i18n="resumeQualificationLabel">دبلوم / شهادة تخصص</span>
+            <p data-i18n="resumeQualificationText">دورات في تصميم التجربة، تطوير الويب، وتحسين الأداء.</p>
+          </div>
+        </div>
+        <div class="resume-card">
+          <h3 data-i18n="resumeDownloadTitle">تحميل السيرة الذاتية</h3>
+          <p data-i18n="resumeDownloadText">يمكنك تحميل السيرة الذاتية بصيغة PDF كما في الملف المرفق، أو التواصل للحصول على نسخة مفصلة.</p>
+          <a class="btn btn-primary" href="file:///C:/الاستــــــــــراحة/وثائق/منحة المملكة العربية السعودية/حسام الجبولي (السيرة الذاتية).pdf" target="_blank" data-i18n="resumeDownloadBtn">تحميل السيرة</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-header">
+            <span data-i18n="contactTitleSpan">تواصل معي</span>
+            <h2 data-i18n="contactTitle">رسالة سريعة</h2>
+          </div>
+          <p data-i18n="contactText">إذا أعجبتك أعمالي أو أردت التعاون، يمكنك التواصل عبر البريد الإلكتروني أو الهاتف.</p>
+          <div class="contact-info">
+            <div><strong data-i18n="contactEmailLabel">البريد:</strong> husamaljabooli2003@gmail.com</div>
+            <div><strong data-i18n="contactPhoneLabel">الهاتف:</strong> 772518173 967+</div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label><span data-i18n="formNameLabel">الاسم</span><input type="text" name="name" data-i18n-placeholder="formName" placeholder="اكتب اسمك" required /></label>
+          <label><span data-i18n="formEmailLabel">البريد</span><input type="email" name="email" data-i18n-placeholder="formEmail" placeholder="example@mail.com" required /></label>
+          <label><span data-i18n="formMessageLabel">الرسالة</span><textarea rows="5" name="message" data-i18n-placeholder="formMessage" placeholder="اكتب رسالتك" required></textarea></label>
+          <button type="submit" class="btn btn-primary" data-i18n="formButton">أرسل الآن</button>
+          <div id="statusMessage" class="status-message"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" data-i18n="footerText">© 2026 جميع الحقوق محفوظة</div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="emailjs-handler.js"></script>
+</body>
+</html>
